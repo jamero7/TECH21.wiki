@@ -8,6 +8,7 @@
 5. When a user logs in, I want to acquire their login details, so I can allow them to use the service. 
 
 
+
 ### Requirements list
 **Job story: When a designer and a company have a match, I want to have a link to their Pinterest boards, so I can exchange them.**
 * A collection of images that describe the designers style (like a Pinterest board).
