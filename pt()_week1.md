@@ -20,3 +20,5 @@
 ***
 
 ### Wireframe
+
+![Wireframe ](https://github.com/jamero7/TECH21/blob/main/wireframe.jpg?raw=true)
