@@ -1,5 +1,3 @@
-# Week 1
-
 ### Job Stories:
 1. When two users have a food match, I want to see what food they like, so I can give restaurant recommendations. 
 2. When users select their interests, I want to see what they are, so I can match them to other users. 
