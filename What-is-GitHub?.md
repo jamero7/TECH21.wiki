@@ -1,0 +1,1 @@
+GitHub allows users to apply version control. This means you can go back to previous versions of what you are working on. There are several version control systems and GitHub uses Distributed Version Control Systems (DVCS). This system completely copies the history of your project so you can go back to any version of it. 
