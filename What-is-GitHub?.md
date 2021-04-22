@@ -8,5 +8,14 @@ GitHub has three main states which are:
 3. Committed, the file is safely stored in your database. 
 
 Once you have committed the file it is practically safe. GitHub makes it hard to mess that file up after it has been committed. Once you commit a file it ends up in the directory, which is the most important part of GitHub. The metadata and object database are stored in here. 
+
+GitHub also provides an area for you to try new things without it being directly deployed. This is called branching. You can create different branches inside your project. 
+
+To document your findings and any other important information, every repository comes with a wiki section. You can add your own pages to this wiki. 
+
 > ### Sources
-> Chacon, S., & Straub, B. (2014). Pro Git (2nd ed.). Apress. https://git-scm.com/book/en/v2 
+> Chacon, S., & Straub, B. (2014). _Pro Git_(2nd ed.). Apress. https://git-scm.com/book/en/v2 
+>
+> GitHub Guides. (2020, 24 juli). _Understanding the GitHub flow_. https://guides.github.com/introduction/flow/
+>
+> GitHub Guides. (2016, 15 juli). _Documenting your projects on GitHub_. https://guides.github.com/features/wikis/#creating-your-wiki
