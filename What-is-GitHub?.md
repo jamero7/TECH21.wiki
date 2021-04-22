@@ -8,5 +8,5 @@ GitHub has three main states which are:
 3. Committed, the file is safely stored in your database. 
 
 Once you have committed the file it is practically safe. GitHub makes it hard to mess that file up after it has been committed. Once you commit a file it ends up in the directory, which is the most important part of GitHub. The metadata and object database are stored in here. 
-> ####Sources
+> ### Sources
 > Chacon, S., & Straub, B. (2014). Pro Git (2de ed.). Apress. https://git-scm.com/book/en/v2 
