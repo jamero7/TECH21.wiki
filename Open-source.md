@@ -7,7 +7,7 @@ When creating an open source project documentation is key. This makes it easier 
 * Contributing guidelines
 * Code of conduct
 
-Almost any digital project can be open source when it has an open source license. This license is required to protect your own legal rights and those of the people contributing to the project. Popular licenses are MIT, Apache 2.0 and GPLv3. 
+Almost any digital project can be open source when it has an open source license. This license is required to protect your own legal rights and those of the people contributing to the project. Popular licenses are MIT, Apache 2.0 and GPLv3. Picking the right open source license depends on the objectives of your project and the dependencies. If these dependencies are permissive, any license will do. If that is not the case, it is better to pick a strong copyleft one. It is important to pick the right open source license as changing it in the future might get complicated. Some licenses are compatible but others won't be. When changing licenses you also have to check in with other contributors. This can be a very long proces. In addition to this open source license you can choose to work with a Contributor License Agreement (CLA). This will function as an extra agreement for all your contributors. It can provide more legal assurances but will also function as an extra burden for contributors that want to make use of the open source project. 
 
 A README file includes information about the project. For example, it shows whether you want collaborators or not. If you do want people to collaborate it should answer these questions: 
 * What does this project do?
