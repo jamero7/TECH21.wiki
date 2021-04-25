@@ -23,5 +23,7 @@ There is still one more step for open source projects which is choosing the righ
 
 > ### Sources
 >
-> Open Source Guides. (n.d.). _Starting an Open Source Project_. Consulted on 22 april 2021, van https://opensource.guide/starting-a-project/
+> Open Source Guides. (n.d.). _Starting an Open Source Project_. Consulted on 22 april 2021, from https://opensource.guide/starting-a-project/
+>
+> Open Source Guides. (n.d.). _The Legal Side of Open Source_. Consulted on 22 april 2021, from https://opensource.guide/starting-a-project/
 
