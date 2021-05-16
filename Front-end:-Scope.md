@@ -1,1 +1,4 @@
-Front-end: Scope
+There are three different ways to declare a variable. This done by using `var`, `let` or `const`. The last two are more recently added and are stricter, but less vulnerable to errors. The location of this variable controls the scope of it. In JavaScript there are global and local scopes. Local variables are declared inside a function or a code block. These are the local scope. Variables are only accessible in the function or code block and are therefore local. Code blocks can use `let` and `const` but not `var`, which is only allowed in a function. Global variables are in the global scope and their acces is not just limited to the function or block code. They can be accessed anywhere in the document. This is the global scope. Declaring variables in the global scope is not recommended as they can be overwritten by local scopes. This is called shadowing. 
+
+> ### Sources
+> Gerchev, I. (February 1, 2021). _Demystifying JavaScript Variable Scope and Hoisting_. Consulted on May 16 2021, from https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/.
