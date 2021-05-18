@@ -16,4 +16,4 @@ console.log(test.func());
 >
 > MDN Web Docs (May 5, 2021). _this_. Consulted on May 18 2021, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this. 
 >
-> Ahmed. H. (February 15, 2017). Understanding Scope in JavaScript. Consulted on May 18 2021, from https://scotch.io/tutorials/understanding-scope-in-javascript.
+> Ahmed. H. (February 15, 2017). _Understanding Scope in JavaScript_. Consulted on May 18 2021, from https://scotch.io/tutorials/understanding-scope-in-javascript.
