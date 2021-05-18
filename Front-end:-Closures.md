@@ -15,4 +15,5 @@ myFunc();`
 
 > ### Sources
 > MDN Web Docs (April 27, 2021). _Closures_. Consulted on May 18 2021, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures.
+>
 > Ram, P. (Januari 16, 2018). _A simple guide to help you understand closures in JavaScript_. Consulted on May 18 2021, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
