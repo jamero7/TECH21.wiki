@@ -15,3 +15,5 @@ console.log(test.func());
 > Chisholme. K (n.d.). _What is the Difference Between Scope and Context in JavaScript?_. Consulted on May 18 2021, from https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/. 
 >
 > MDN Web Docs (May 5, 2021). _this_. Consulted on May 18 2021, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this. 
+>
+> Ahmed. H. (February 15, 2017). Understanding Scope in JavaScript. Consulted on May 16 2021, from https://scotch.io/tutorials/understanding-scope-in-javascript.
