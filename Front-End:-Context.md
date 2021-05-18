@@ -1,4 +1,4 @@
-Context is often confused with scope. Where scope refers to the visibility of variables, context refers to an object. This is done by using `this` followed by a objects property (see code example). When it is used outside of a function, `this` refers to the `window`. When it is used inside a function but does not have a value, `this` will still refer to the `window`. 
+Context is often confused with scope. Where scope refers to the visibility of variables, context refers to an object. This is done by using `this` which is often followed by an objects property (see code example). When it is used outside of a function, `this` refers to the `window`. The window is the context in this case. When it is used inside a function but does not have a value, `this` will still refer to the `window`. The context in `this.property` will be the object that holds the property. 
 
 
 ### Code example context
