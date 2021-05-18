@@ -1,0 +1,1 @@
+Context is often confused with scope. Where scope refers to the visibility of variables, context refers to an object. This is done by using `this` followed by a objects property (see code example). 
