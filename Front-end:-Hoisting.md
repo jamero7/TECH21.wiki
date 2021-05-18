@@ -15,4 +15,4 @@ Hoisting also applies on function decelerations. When function is used the first
 > ### Sources
 > Ahmed. H. (February 15, 2017). _Understanding Scope in JavaScript_. Consulted on May 18 2021, from https://scotch.io/tutorials/understanding-scope-in-javascript.
 >
-> MDN Web Docs (April 28, 2021). _Hoisting_. Consulted on May 18 2021, from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting?retiredLocale=nl. 
+> Gerchev, I. (February 1, 2021). _Demystifying JavaScript Variable Scope and Hoisting_. Consulted on May 18 2021, from https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/.
