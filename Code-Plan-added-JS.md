@@ -1,7 +1,7 @@
 # HTML + CSS + JS
 
-* [HTML]()
-* [HTML + CSS]()
+* [HTML](https://github.com/jamero7/TECH21/wiki/Code-plan-HTML)
+* [HTML + CSS](https://github.com/jamero7/TECH21/wiki/Code-plan-added-CSS)
 
 ***
 
