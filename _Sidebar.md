@@ -1,2 +1,6 @@
 ## Front-end research
-1. [Progressive Enhancement](https://github.com/jamero7/TECH21/wiki/Front-end:-Progressive-Enhancement)
+* [Progressive Enhancement](https://github.com/jamero7/TECH21/wiki/Front-end:-Progressive-Enhancement)
+* [Scope](https://github.com/jamero7/TECH21/wiki/Front-end:-Scope)
+* [Context](https://github.com/jamero7/TECH21/wiki/Front-end:-Context)
+* [Hoisting](https://github.com/jamero7/TECH21/wiki/Front-end:-Hoisting)
+* [Closures](https://github.com/jamero7/TECH21/wiki/Front-end:-Closures)
