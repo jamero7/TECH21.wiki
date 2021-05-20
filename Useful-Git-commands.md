@@ -37,3 +37,6 @@ Working in a collaborative project is great when the communication is done right
 Once you have committed a file it is save in Github. When you accidentally delete this file you can always restore it by using the the Git command below.
 
 `git checkout <deleting_commit> -- <file_path>`
+
+> ### Sources
+> GitHub (n.d.). _tips_. Consulted on May 20 2021, from https://github.com/git-tips/tips.
