@@ -1,6 +1,8 @@
 ### Concept
 * [Code Plan](https://github.com/jamero7/TECH21/wiki/Code-plan-HTML)
 
+***
+
 ### Front-end research
 * [Progressive Enhancement](https://github.com/jamero7/TECH21/wiki/Front-end:-Progressive-Enhancement)
 * [Scope](https://github.com/jamero7/TECH21/wiki/Front-end:-Scope)
