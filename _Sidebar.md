@@ -1,4 +1,5 @@
 ## Concept
+* Job stories and requirement list
 * [Code Plan](https://github.com/jamero7/TECH21/wiki/Code-plan-HTML)
 
 ## Front-end research
