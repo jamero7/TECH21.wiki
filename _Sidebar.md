@@ -1,5 +1,5 @@
 ## Concept
-* Job stories and requirement list
+* [Job stories and requirement list](https://github.com/jamero7/TECH21/wiki/Concept)
 * [Code Plan](https://github.com/jamero7/TECH21/wiki/Code-plan-HTML)
 
 ## Front-end research
