@@ -13,3 +13,4 @@
 ## Github Research
 * [What is Github?](https://github.com/jamero7/TECH21/wiki/What-is-GitHub%3F)
 * [Useful Git commands](https://github.com/jamero7/TECH21/wiki/Useful-Git-commands)
+[Git messages](https://github.com/jamero7/TECH21/wiki/Commit-messages)
